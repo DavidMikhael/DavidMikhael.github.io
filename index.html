@@ -1,0 +1,122 @@
+David Mikhael
+Research
+Publications
+Talks & awards
+Code
+Experience
+Contact
+￼
+David Mikhael
+Computational neuroscientist · Deep brain stimulation · Functional connectomics · Neural biomarkers
+DBS target
+ALIC
+STN
+GPi
+VIM
+Dentate
+
+Anterior limb of the internal capsule
+Prefrontal–limbic circuit
+Indication: OCD
+Connectivity fingerprint
+
+Each stimulation site engages a different brain network. I map those connections with tractography and fMRI to explain who responds to stimulation and to refine where and how to stimulate. Pick a target to explore. Illustrative connectivity, not patient data.
+I'm a Bioengineering PhD candidate in the UCSF–UC Berkeley joint program, advised by Dr. Melanie Morrison in UCSF Radiology & Biomedical Imaging.
+I build reproducible computational pipelines that turn neuroimaging into clinically useful signals for neuromodulation: predicting who will benefit from deep brain stimulation (DBS), mapping the network states that therapeutic stimulation produces, and finding biomarkers that can personalize stimulation. My work spans simultaneous DBS-fMRI, resting-state connectivity, diffusion tractography and machine learning, in Parkinson's disease and OCD.
+See my research Download CV Google Scholar LinkedIn
+
+Completing my PhD in May 2027 and open to research scientist and neural data science roles in neurotechnology.
+Movement Disorders
+First-author paper (2026): preoperative fMRI connectivity predicts medication change after DBS
+2× Magna Cum Laude
+ISMRM merit awards, 2025 and 2026
+ISMRM 2026 oral
+Selected by the Annual Meeting committee as a highlighted abstract
+3,400+ sessions
+Longitudinal tRNS–fNIRS data analyzed at Neurode
+Research
+How brain networks predict, and respond to, therapeutic stimulation.
+Parkinson's disease · Outcome prediction
+Predicting who benefits from DBS, before surgery
+Response to deep brain stimulation in Parkinson's disease varies widely, and clinicians lack reliable prognostic criteria. Using preoperative resting-state fMRI, I extracted ROI-to-ROI functional connectivity and applied LASSO-based feature selection to predict post-operative reduction in antiparkinsonian medication (LEDD). Cortico-striato-cerebellar connections explained roughly 20% additional variance in outcome beyond standard clinical predictors, including preoperative motor scores.
+Movement Disorders paper
+Code & de-identified data
+ISMRM 2025 abstract
+
+Connectivity matrix, selected features outlined (schematic)
+OCD · Simultaneous DBS-fMRI
+Network states linked to therapeutic DBS for OCD
+With patients receiving DBS for severe, treatment-refractory OCD, we cycle stimulation ON and OFF during fMRI. I built a Gaussian-mixture co-activation pattern (CAP) pipeline that identifies recurring whole-brain states and quantifies their fractional occupancy, dwell time and transition probabilities, with mixed-effects models for repeated scans. The goal: find the dynamic network signatures that separate responders from non-responders, extending prior static-connectivity work.
+ISMRM 2026 oral abstract
+Manuscript in preparation
+
+State sequence across stimulation blocks (schematic)
+Non-invasive neuromodulation · Industry
+Biomarkers for personalized tRNS at Neurode
+As a Research Scientist at Neurode, I analyze more than 3,400 longitudinal transcranial random-noise stimulation (tRNS) sessions recorded with fNIRS. I characterize stimulation-associated changes in prefrontal functional connectivity, dose–response relationships and their links to user-reported focus and behavior, to identify response biomarkers for personalized and future closed-loop stimulation.
+
+One mark per recorded session: 3,400
+Publications
+Peer-reviewed articles. Citations on Google Scholar.
+		2026 Preoperative functional connectivity predicts antiparkinson drug change after deep brain stimulation Mikhael D, Deutsch S, Mehta J, Wang S, Kornak J, Starr PA, Ostrem JL, Wang DD, Bledsoe IO, Morrison MA. Movement Disorders 41(1):168–178. DOI PubMed Free full text Code  2026 Cerebellar deep brain stimulation during fMRI: initial findings and simulation-informed thermal assessment Yang B, Bledsoe IO, Deutsch S, Mikhael D, Riemer S, Wiltshire A, Wang S, Reid L, Starr PA, Graham SJ, San Luciano M, Morrison MA. AJNR American Journal of Neuroradiology 47(7):1933–1939. PubMed Free full text 
+Talks, posters & awards
+International Society for Magnetic Resonance in Medicine (ISMRM) and Society for Neuroscience (SfN).
+		May 2026 Identifying network states linked to the therapeutic efficacy of deep brain stimulation for OCD Mikhael D, Slepneva N, Khim S, Norbu T, Starr PA, Lee M, Morrison MA. ISMRM–ISMRT Annual Meeting, Cape Town, South Africa. Oral presentation (505-02-001, “Insights into Psychiatric Disorders and the Human Connectome”) and AMPC-selected poster (271-01-053). Magna Cum Laude Merit AwardAnnual Meeting Planning Committee Selection Award Abstract  May 2025 MR functional connectivity as an effective prognostic biomarker for degree of PD medication reduction after DBS Mikhael D, Deutsch S, Mehta J, Wang S, Starr PA, Ostrem J, Wang D, Bledsoe IO, Morrison MA. ISMRM–ISMRT Annual Meeting, Honolulu, Hawaiʻi. Poster, abstract #5185. Magna Cum Laude Merit Award DOI Abstract  Nov 2023 Reward omission and social frustration impair subsequent odor discrimination in mice Mikhael D, Garg R, Yu CR. Neuroscience 2023, Society for Neuroscience Annual Meeting, Washington, D.C. 
+Code
+Open, documented analysis pipelines from the Morrison Lab at UCSF.
+DBS_fMRI_prediction
+Feature extraction on resting-state fMRI ROI-to-ROI correlations and prediction of antiparkinsonian medication change after DBS. Includes CONN preprocessing template, connectivity-matrix generation and de-identified data to reproduce the Movement Disorders results.
+Python
+MATLAB
+CONN Toolbox
+scikit-learn
+Apache-2.0
+DBS_fMRI_CAPanalysis
+Co-activation pattern analysis for simultaneous DBS-fMRI: per-scan z-scoring, balanced frame selection, Gaussian-mixture state estimation, fractional occupancy, dwell time and transition matrices, bootstrap confidence intervals and permutation testing, configured through a single YAML file.
+Python
+Gaussian mixture models
+Mixed-effects models
+Public release with the OCD manuscript.
+Experience
+Research Scientist
+Neurode · July 2026 – present
+	•	Analyze 3,400+ longitudinal tRNS–fNIRS sessions to characterize stimulation-associated prefrontal connectivity changes, dose–response relationships and links to focus and behavioral outcomes.
+	•	Identify candidate neural response biomarkers and dose-sensitive connectivity patterns to inform personalized and closed-loop tRNS.
+Graduate Student Researcher
+Morrison Lab, Radiology & Biomedical Imaging, UCSF · 2024 – present
+	•	Develop reproducible workflows for fMRI preprocessing, static and dynamic functional connectivity, and co-activation pattern / state modeling.
+	•	Apply clustering, regularized regression and graph/network analysis to study therapeutic DBS response.
+	•	Work across fMRI, diffusion MRI, tractography/connectomics and stimulation-related signals; communicate findings through manuscripts, abstracts and figures.
+Research Associate
+Human Brain Mapping Lab, Feinstein Institutes for Medical Research · 2023 – 2024
+	•	Supported analysis workflows for intracranial EEG brain-mapping studies in patients with epilepsy, including data organization, quality control and reproducible analysis.
+Education
+Ph.D., Bioengineering
+UCSF–UC Berkeley Graduate Program in Bioengineering · 2024 – May 2027 (expected)
+Advisor: Melanie Morrison, PhD
+B.S., Data Science
+Minerva University, San Francisco · 2019 – 2023
+Skills
+Neuroimaging
+fMRI preprocessing, GLM, static & dynamic FC, CAP/state modeling, dMRI, DTI/DKI, tractography, connectomics
+Machine learning
+scikit-learn, PyTorch, regularized regression, unsupervised clustering, graph/network analysis, multimodal neural networks
+Neural signals
+EEG / iEEG signal processing, fNIRS, stimulation-related signals
+Software
+Python, MATLAB, R · SPM, CONN, FSL, AFNI, MRtrix3, ANTs, Lead-DBS
+Get in touch
+I'm happy to talk about research scientist roles, collaborations in neuromodulation, or the work above.
+Email
+davidusm23@gmail.com
+LinkedIn
+linkedin.com/in/david-mikhael-232a7718a
+Phone
+(415) 605-8047
+Google Scholar
+Publications & citations
+Code
+github.com/Radiology-Morrison-lab-UCSF
+Based in
+San Francisco, California
+© 2026 David Mikhael · Last updated December 2026
